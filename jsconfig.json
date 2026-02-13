@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES5",
+    "module": "commonjs",
+    "checkJs": true,
+    "strict": false,
+    
+    // 핵심 설정: 파일을 독립된 모듈로 강제 인식시켜 변수 충돌 방지
+    "moduleDetection": "force" 
+  },
+  "include": [
+    "*.js",
+    //"aris_api.d.ts",            // 영문 버전        
+    "aris_api_korean.d.ts"
+  ]
+}
